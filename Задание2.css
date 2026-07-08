@@ -1,0 +1,36 @@
+.bold{
+            font-weight: bold;
+        }
+.red{
+            color: red;
+        }
+.brown{
+            color: brown;
+        }
+.pink{
+            color: pink;
+        }
+.green{
+            color: green;
+        }
+.word1 {
+            font-size: xx-small;
+        }
+.word2 {
+            font-size: x-small;
+        }
+.word3 {
+            font-size: smaller;
+        }
+.word4 {
+            font-size: medium;
+        }
+.word5 {
+            font-size: larger;
+        }
+.word6 {
+            font-size: x-large;
+        }
+.word7 {
+            font-size: xx-large;
+        }
